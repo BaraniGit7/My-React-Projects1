@@ -1,0 +1,55 @@
+
+
+.app {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding:250px;
+  
+}
+.title{
+  font-size: 2rem;
+  font-weight: bold;
+  margin: auto;
+width:100px;
+ margin: auto;
+  width: 50%;
+  padding: 10px;
+display:inline-block;
+
+}
+
+
+.app1 {
+   border: 1px solid black;
+   border-radius: 10px;
+ 
+text-align: center;
+padding: 1px 1px;
+padding-left: 0%;
+}
+
+
+.par {
+  font-size: 2em;
+  margin-bottom: top;
+
+
+}
+
+
+button
+{
+  background-color: lightblue;
+  cursor:crosshair;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  margin-right: 5px;
+  padding: 10px 20px;
+  gap: 100px;
+  flex-direction: column;
+}
+
+button:hover {
+ background-color: aquamarine; 
+}

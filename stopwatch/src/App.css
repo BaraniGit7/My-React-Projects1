@@ -1,0 +1,59 @@
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;        
+  justify-content: center;    
+  height: 100vh;
+  background-color: #f9f9f9;
+  padding: 20px;
+}
+
+
+.stop {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+
+.time {
+  font-size: 2rem;
+  font-family:sans-serif;
+  border: 1px solid black;
+  border-radius: 8px;
+  background-color: rgb(238, 195, 199);
+  padding: 10px 20px;
+  width: 200px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+
+.button-column {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;  
+  align-items: center;
+}
+
+
+button {
+  padding: 10px 20px;
+  border: auto;
+  border-radius: 4px;
+  font-weight: bold;
+  background-color: #dbd1d2;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+  width: 125%;
+}
+
+button:hover {
+  background-color: #0c78eb;
+}
